@@ -17,7 +17,5 @@
 
 [https://biogenixrxreviwesmale.blogspot.com/2019/12/get-down-to-healthful-weight-with.html](https://biogenixrxreviwesmale.blogspot.com/2019/12/get-down-to-healthful-weight-with.html)
 
-[https://www.irakyat.my/forums/topic/12029/what-is-ed-medicinal-drug-originally-invented-as/view/post_id/12656 
 
-http://lyricsandvoicez.com/blogs/post/85903](https://www.irakyat.my/forums/topic/12029/what-is-ed-medicinal-drug-originally-invented-as/view/post_id/12656 http://lyricsandvoicez.com/blogs/post/85903)
 
